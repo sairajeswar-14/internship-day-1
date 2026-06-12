@@ -1,0 +1,6 @@
+a = int(input("Enter value of a:"))
+b = int(input("Enter value of b:"))
+print(f"{a+b} Addition")
+print(f"{a-b} subtraction")
+print(f"{a*b} multiplication")
+print(f"{a/b} division")
